@@ -1,0 +1,145 @@
+{
+  "timestamp": "2026-05-04T11:32:00.828565",
+  "system_info": {
+    "hostname": "Gokul",
+    "platform": "Windows",
+    "cpu_count": 8,
+    "memory_total": 7.2390594482421875,
+    "disk_total": 136.86034774780273
+  },
+  "real_metrics": {
+    "server_id": "Server_Gokul",
+    "timestamp": "2026-05-04T11:32:00.384975",
+    "cpu_utilization": 0.125,
+    "memory_utilization": 0.871,
+    "network_io": 0.02037150192260742,
+    "disk_io": 0.741,
+    "load_average": 0.0,
+    "uptime": 0.35883116722106934
+  },
+  "servers_data": [
+    {
+      "server_id": "Server_0",
+      "timestamp": "2026-05-04T11:32:00.718859",
+      "cpu_utilization": 0.214,
+      "memory_utilization": 0.792,
+      "network_io": 0.05,
+      "disk_io": 0.701,
+      "load_average": 0.1,
+      "uptime": 0.4685370922088623
+    },
+    {
+      "server_id": "Server_1",
+      "timestamp": "2026-05-04T11:32:00.718859",
+      "cpu_utilization": 0.264,
+      "memory_utilization": 0.832,
+      "network_io": 0.05,
+      "disk_io": 0.721,
+      "load_average": 0.1,
+      "uptime": 0.4685370922088623
+    },
+    {
+      "server_id": "Server_2",
+      "timestamp": "2026-05-04T11:32:00.718859",
+      "cpu_utilization": 0.314,
+      "memory_utilization": 0.872,
+      "network_io": 0.05,
+      "disk_io": 0.741,
+      "load_average": 0.1,
+      "uptime": 0.4685370922088623
+    },
+    {
+      "server_id": "Server_3",
+      "timestamp": "2026-05-04T11:32:00.718859",
+      "cpu_utilization": 0.364,
+      "memory_utilization": 0.912,
+      "network_io": 0.0503724308013916,
+      "disk_io": 0.761,
+      "load_average": 0.1,
+      "uptime": 0.4685370922088623
+    },
+    {
+      "server_id": "Server_4",
+      "timestamp": "2026-05-04T11:32:00.718859",
+      "cpu_utilization": 0.41400000000000003,
+      "memory_utilization": 0.95,
+      "network_io": 0.0803724308013916,
+      "disk_io": 0.781,
+      "load_average": 0.1,
+      "uptime": 0.4685370922088623
+    }
+  ],
+  "health_classifications": [
+    "EXCELLENT",
+    "EXCELLENT",
+    "CRITICAL",
+    "CRITICAL",
+    "CRITICAL"
+  ],
+  "optimization": {
+    "best_server_index": 0,
+    "selection_vector": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "energy": -4.0,
+    "qubo_meta": {
+      "imbalance_weight": 1.0,
+      "high_class_penalty": 0.25,
+      "one_hot_penalty": 4.0,
+      "infeasible_penalty": 1000000.0,
+      "w_load": 1.0,
+      "w_cpu": 1.0,
+      "w_memory": 1.0,
+      "w_response_time": 1.0,
+      "w_energy": 1.0,
+      "objective": "imbalance",
+      "solver": "sa"
+    },
+    "qubo_matrix": [
+      [
+        -4.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        -4.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0,
+        -4.0,
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0,
+        8.0,
+        -4.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        -4.0
+      ]
+    ]
+  },
+  "performance": {
+    "avg_load": 0.1,
+    "critical_servers": 3,
+    "healthy_servers": 2
+  }
+}
